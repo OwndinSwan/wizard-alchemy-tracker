@@ -13,7 +13,7 @@
             ],
             "source_type": "discord",
             "source_id": "1479652832155275307",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         },
         {
             "name": "Evomon",
@@ -29,7 +29,7 @@
             ],
             "source_type": "roblox",
             "source_id": "134381727982611",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         },
         {
             "name": "Anime Fighting Simulator",
@@ -49,7 +49,7 @@
             ],
             "source_type": "discord",
             "source_id": "1517013661896544286",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         },
         {
             "name": "[UPD] Mini War",
@@ -64,6 +64,8 @@
         {
             "name": "Survive Zombie Arena",
             "codes": [
+                "JINGLE",
+                "SZA1YEAR",
                 "DUNGEONS",
                 "SPOOKY",
                 "FACTIONS",
@@ -75,7 +77,7 @@
             ],
             "source_type": "discord",
             "source_id": "1458213139605618830",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         },
         {
             "name": "Power Blast Lucky Blocks!",
@@ -132,7 +134,7 @@
             ],
             "source_type": "discord",
             "source_id": "1298366836248674314",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         },
         {
             "name": "Catch a Monster",
@@ -150,7 +152,7 @@
             ],
             "source_type": "discord",
             "source_id": "1441439059649105952",
-            "last_updated": "2026-12-12T10:07:09.355609+08:00"
+            "last_updated": "2026-12-13T01:42:27.114314+08:00"
         }
     ]
 }

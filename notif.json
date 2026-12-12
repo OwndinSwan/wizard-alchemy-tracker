@@ -1,6 +1,16 @@
 {
-    "unread_count": 48,
+    "unread_count": 50,
     "logs": [
+        {
+            "type": "info",
+            "message": "\u2728 New code found for Survive Zombie Arena: JINGLE",
+            "timestamp": "Dec 13, 01:42 AM PHT"
+        },
+        {
+            "type": "info",
+            "message": "\u2728 New code found for Survive Zombie Arena: SZA1YEAR",
+            "timestamp": "Dec 13, 01:42 AM PHT"
+        },
         {
             "type": "info",
             "message": "\u2728 New code found for Catch a Monster: Stellune",
@@ -140,16 +150,6 @@
             "type": "info",
             "message": "\u2728 New code found for Survive Zombie Arena: SWAGGYBOI",
             "timestamp": "Aug 16, 11:18 PM PHT"
-        },
-        {
-            "type": "info",
-            "message": "\u2728 New code found for Survive Zombie Arena: NODELAYSWAG",
-            "timestamp": "Aug 16, 11:18 PM PHT"
-        },
-        {
-            "type": "info",
-            "message": "\u2728 New code found for Catch a Monster: scared",
-            "timestamp": "Aug 14, 11:49 PM PHT"
         }
     ],
     "system_state": "Error"
