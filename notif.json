@@ -1,6 +1,11 @@
 {
-    "unread_count": 50,
+    "unread_count": 51,
     "logs": [
+        {
+            "type": "info",
+            "message": "\u2728 New code found for Catch a Monster: HappyNewYear",
+            "timestamp": "Jan 01, 10:29 PM PHT"
+        },
         {
             "type": "info",
             "message": "\u2728 New code found for Survive Zombie Arena: JINGLE",
@@ -145,11 +150,6 @@
             "type": "info",
             "message": "\u2728 New code found for Catch a Monster: Lygear",
             "timestamp": "Aug 21, 11:30 PM PHT"
-        },
-        {
-            "type": "info",
-            "message": "\u2728 New code found for Survive Zombie Arena: SWAGGYBOI",
-            "timestamp": "Aug 16, 11:18 PM PHT"
         }
     ],
     "system_state": "Error"
